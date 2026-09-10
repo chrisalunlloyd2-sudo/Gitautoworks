@@ -1,10 +1,8 @@
 import os
 import sys
-from src.utils import initialize_repository, manage_commits, track_issues
-
+from utils import initialize_repository, manage_commits, track_issues
 
 def main():
-    """Main (function)."""
     # Initialize repository
     initialize_repository()
 
@@ -13,7 +11,6 @@ def main():
 
     # Track issues
     track_issues()
-
 
 if __name__ == "__main__":
     main()
